@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ujian sekolah</title>
+  </head>
+  <body>
+    <script>  
+      let kartuPeserta = prompt("Apakah Anda membawa kartu peserta ujian? (ya/tidak)");
+      let kartuIdentitas = prompt("Apakah Anda membawa kartu identitas siswa? (ya/tidak)");
+
+      if (kartuPeserta === "ya" && kartuIdentitas === "ya") {
+        alert("Kode 1: Anda diizinkan mengikuti ujian.");
+      } else if (kartuPeserta === "tidak" && kartuIdentitas === "ya") {
+        alert("Kode 1: Anda diizinkan mengikuti ujian.");
+      } else {
+        alert("Kode 2: Anda tidak diizinkan mengikuti ujian.");
+      }
+    </script>
+  </body>
+</html>

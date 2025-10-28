@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let nomorUndian = prompt("Masukkan nomor undian Anda (1-10):");
+nomorUndian = parseInt(nomorUndian);
+
+if (nomorUndian >= 1 && nomorUndian <= 10) {
+    if (nomorUndian === 1) {
+        alert("Selamat! Anda mendapatkan hadiah utama: Sepeda.");
+    } else if (nomorUndian === 2 || nomorUndian === 3) {
+        alert("Selamat! Anda mendapatkan hadiah: Jam tangan.");
+    } else if (nomorUndian >= 4 && nomorUndian <= 6) {
+        alert("Selamat! Anda mendapatkan hadiah: Boneka.");
+    } else {
+        alert("Selamat! Anda mendapatkan hadiah: Gantungan kunci.");
+    }
+} else {
+    alert("Maaf, nomor undian tidak valid. Harap masukkan angka antara 1-10.");
+}
+
+    </script>
+</body>
+</html>
